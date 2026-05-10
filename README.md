@@ -194,11 +194,3 @@ When you're ready to record your video demo:
 6. `terraform destroy`
 
 ---
-
-## What to say in your report
-
-**Services comparison (for report section):**
-- Lambda vs EC2: Lambda chosen because it's event-driven, scales to zero (no idle cost), perfect for scheduled 5-min fetch tasks
-- DynamoDB vs RDS: DynamoDB chosen because price data is time-series (no joins needed), scales automatically, TTL feature saves cost
-- CloudFront vs direct S3: CloudFront adds HTTPS, caching at edge, faster globally
-- EventBridge vs manual cron: EventBridge is serverless, no infrastructure to manage, sub-minute accuracy
